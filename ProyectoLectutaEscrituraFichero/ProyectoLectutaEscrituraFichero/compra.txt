@@ -1,0 +1,2 @@
+Manzanas: 1
+Naranja: 2
